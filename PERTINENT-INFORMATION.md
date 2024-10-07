@@ -61,6 +61,7 @@ The history of launching machines is diverse and stretches across different fiel
 **Pneumatic and Hydraulic Launchers:** Some launchers, like air cannons or water rockets, use compressed air or fluid to create pressure. When the pressure is released, it propels the object forward.
 
 
+(![WhatsApp Image 2024-10-07 at 22 32 56_37c0029b](https://github.com/user-attachments/assets/4a8b3d64-03ff-4869-946b-9367c081addf))
 
 
 
