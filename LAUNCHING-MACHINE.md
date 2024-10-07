@@ -42,6 +42,10 @@ This development reflects a broader trend in automation and personalized trainin
 
 ### 1.3 SOME LAUNCHING MACHINES
 
+|SL.NO|PROJECT IDEAS|ABOUT IT|LINK|
+|-----|-------------|----------------|---------|
+|1|MISSILE LAUNCHER| Uses a hydraulic or pneumatic system to pressurize and eject the missile. Some systems also use electronic targeting and control mechanisms for precision launching.|https://images.app.goo.gl/JyEAEfg2HUcvyCc88|
+
 
 ### 2 WORKING MECHANISM OF LAUNCHING MECHANISM
 
@@ -128,10 +132,3 @@ The working mechanism of a **launching machine** involves several key components
    
 3. **Catapult (Construction)**: Involves a counterweight system where the gravitational potential energy of the weight is converted into kinetic energy, launching an object over a distance.
 
-### Summary of Key Components:
-- **Power Source**: Electric motors, springs, hydraulic/pneumatic systems.
-- **Energy Storage**: Springs, flywheels, pressurized air/fluid.
-- **Launch Mechanism**: Wheels, belts, compressed air, rotating discs.
-- **Control Systems**: Manual or automated with sensors, angle/speed adjustments.
-
-The efficiency of the launching machine depends on how well these components are integrated and controlled, ensuring precise and consistent object propulsion.
