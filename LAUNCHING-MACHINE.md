@@ -197,6 +197,8 @@ Step 4: Uploading the Code
 Step 5: Testing the Radar System
 
 ### 2.3 LAUNCHING MACHINE (LINK)
+LINK - https://youtu.be/uVDN7dyX_9Y?si=RPTa3rlAFjkbNoyZ
 
+![WhatsApp Image 2024-10-07 at 22 32 57_24c68ef5](https://github.com/user-attachments/assets/7c2ee44e-53a6-41fe-96ec-0ecaf86254e7)
 
 
