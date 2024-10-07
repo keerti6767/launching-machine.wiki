@@ -46,7 +46,8 @@ This development reflects a broader trend in automation and personalized trainin
 |-----|-------------|----------------|---------|
 |1|MISSILE LAUNCHER| Uses a hydraulic or pneumatic system to pressurize and eject the missile. Some systems also use electronic targeting and control mechanisms for precision launching.|![gettyimages-1244951606-612x612](https://github.com/user-attachments/assets/e6f12c47-42a6-40ab-8796-ae8afbdc721e)|
 |2|Tennis Ball Machine| Uses two spinning wheels positioned opposite each other. The ball is gripped between the wheels and accelerated out of the machine. The speed and spin are controlled by varying the wheel speeds and angles.|![51C9AK8UYPL](https://github.com/user-attachments/assets/10c17842-180f-4345-858f-b634a42fca28)|
-|3|CATAPULT|Involves a counterweight system where the gravitational potential energy of the weight is converted into kinetic energy, launching an object over a distance.|
+|3|CATAPULT|Involves a counterweight system where the gravitational potential energy of the weight is converted into kinetic energy, launching an object over a distance.|![depositphotos_95701614-stock-illustration-old-wooden-catapult-loaded-stones](https://github.com/user-attachments/assets/e68affb5-70dc-42ea-98e2-31f9c5ca4868)|
+
 
 
 ### 2 WORKING MECHANISM OF LAUNCHING MECHANISM
